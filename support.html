@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tabuu — Destek / Support</title>
+  <title>Tabuu · Destek / Support</title>
   <style>
     :root { color-scheme: light dark; --fg: #111; --bg: #fff; --muted: #555; }
     @media (prefers-color-scheme: dark) {
@@ -11,42 +11,52 @@
     }
     body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; line-height: 1.55; max-width: 42rem; margin: 2rem auto; padding: 0 1.25rem; color: var(--fg); background: var(--bg); }
     nav { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
-    a { color: inherit; }
+    a { color: inherit; overflow-wrap: anywhere; }
     .meta { color: var(--muted); font-size: 0.95rem; }
     hr { border: 0; border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); margin: 2.5rem 0; }
   </style>
 </head>
 <body>
   <nav>
+    <a href="#tr">Türkçe</a>
+    <a href="#en">English</a>
     <a href="./privacy.html">Gizlilik / Privacy</a>
   </nav>
 
-  <section lang="tr">
+  <section id="tr" lang="tr">
     <h1>Tabuu Destek</h1>
-    <p class="meta">Uygulama: Tabuu (App Store: Tabuu: Laflio) · Murat Kardeşler</p>
+    <p class="meta">Tabuu · Murat Kardeşler</p>
     <p>E-posta: <a href="mailto:murat.kardesler3019@gmail.com">murat.kardesler3019@gmail.com</a></p>
-    <h2>Sık durumlar</h2>
-    <ul>
-      <li>Hesap açmanız gerekmez.</li>
-      <li>Ücretsiz desteler indirildikten sonra çevrimdışı oynanabilir.</li>
-      <li>Ücretli destede sorun olursa App Store satın alma kaydınızı kontrol edin; uygulamada “Satın alımları geri yükle” vardır.</li>
-    </ul>
+    <h2>Ücretsiz deste inmiyor</h2>
+    <p>İnternet bağlantını kontrol edip deste listesini yeniden aç. Hesap açman gerekmez. İndirilen ücretsiz destelerle çevrimdışı oynayabilirsin.</p>
+    <p><strong>1.2.1 ve önceki sürümler</strong> listeyi, kapakları ve ücretsiz kartları Supabase üzerinden indirir. <strong>1.2.2</strong> bu içerikleri kendi sunucumuzdan (muratkardesler.com) alır.</p>
+    <h2>Satın aldığım deste görünmüyor</h2>
+    <p>Desteyi tekrar satın alma. App Store satın alma geçmişinde işlemi bul. Satın alırken kullandığın Apple Hesabı ile giriş yaptığından emin ol ve Tabuu’da “Satın alımları geri yükle” seçeneğini dene.</p>
+    <p>1.2.2’de doğrulama hizmeti açıkken sunucumuz, satın alma ve geri yükleme sırasında işlemin geçerliliğini ve iade durumunu Apple ile kontrol eder. Hizmete ulaşılamıyorsa daha sonra tekrar dene. Sorun sürerse indirdiğin kartları ve maç kaydını korumak için uygulamayı silmeden bize yaz.</p>
+    <h2>Kayıtlı maçıma nasıl dönerim?</h2>
+    <p>Güncelleme sonrası eski bir maçı ilk kez açarken internete bağlanman gerekebilir. Yetişkinlere yönelik desteler için yaş onayı tekrar istenebilir.</p>
+    <p>Yardım isterken uygulama ve iOS sürümünü, deste adını ve sorunun hangi adımda çıktığını belirt. Parola, makbuz veya ödeme bilgisi gönderme.</p>
+
     <p><a href="./privacy.html">Gizlilik bildirimi</a></p>
   </section>
 
   <hr />
 
-  <section lang="en">
+  <section id="en" lang="en">
     <h1>Tabuu Support</h1>
-    <p class="meta">App: Tabuu (App Store: Tabuu: Laflio) · Murat Kardeşler</p>
+    <p class="meta">Tabuu · Murat Kardeşler</p>
     <p>Email: <a href="mailto:murat.kardesler3019@gmail.com">murat.kardesler3019@gmail.com</a></p>
-    <h2>Common cases</h2>
-    <ul>
-      <li>No account is required.</li>
-      <li>Free decks can be played offline after download.</li>
-      <li>For paid-deck issues, check your App Store purchase and use Restore Purchases in the app.</li>
-    </ul>
-    <p><a href="./privacy.html">Privacy notice</a></p>
+    <h2>A free deck will not download</h2>
+    <p>Check your connection and reopen the deck list. You do not need an account. You can play downloaded free decks offline.</p>
+    <p><strong>1.2.1 and earlier</strong> download the catalog, covers and free cards from Supabase. <strong>1.2.2</strong> gets this content from our own server (muratkardesler.com).</p>
+    <h2>A purchased deck is missing</h2>
+    <p>Do not buy the deck again. Find the purchase in your App Store purchase history. Make sure you’re signed in with the same Apple Account you used to buy the deck, then choose “Restore Purchases” in Tabuu.</p>
+    <p>In 1.2.2, when the verification service is available, our server checks transaction validity and refund status with Apple when you buy a deck or restore purchases. If the service is unavailable, try again later. If the problem continues, contact us before deleting the app so you can keep your downloaded cards and saved game.</p>
+    <h2>How do I resume a saved game?</h2>
+    <p>After an update, you may need to connect to the internet the first time you open an older game. Adult decks may ask you to confirm your age again.</p>
+    <p>Include your app version, iOS version, deck name and the step where the issue occurred. Do not send passwords, receipts or payment details.</p>
+
+    <p><a href="./privacy.html#en">Privacy notice</a></p>
   </section>
 </body>
 </html>

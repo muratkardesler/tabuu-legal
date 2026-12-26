@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tabuu — Gizlilik / Privacy</title>
+  <title>Tabuu · Gizlilik / Privacy</title>
   <style>
     :root { color-scheme: light dark; --fg: #111; --bg: #fff; --muted: #555; }
     @media (prefers-color-scheme: dark) {
@@ -12,7 +12,7 @@
     body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; line-height: 1.55; max-width: 42rem; margin: 2rem auto; padding: 0 1.25rem; color: var(--fg); background: var(--bg); }
     h1, h2 { line-height: 1.25; }
     nav { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
-    a { color: inherit; }
+    a { color: inherit; overflow-wrap: anywhere; }
     .meta { color: var(--muted); font-size: 0.95rem; }
     hr { border: 0; border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); margin: 2.5rem 0; }
   </style>
@@ -26,7 +26,7 @@
 
   <section id="tr" lang="tr">
     <h1>Tabuu Gizlilik Bildirimi</h1>
-    <p class="meta">Son güncelleme: 21 Kasım 2026 · Uygulama: Tabuu (App Store adı: Tabuu: Laflio)</p>
+    <p class="meta">Tabuu · 26 Aralık 2026</p>
 
     <h2>Kim</h2>
     <p>Bu bildirimin sorumlusu Murat Kardeşler’dir (bireysel geliştirici).</p>
@@ -36,18 +36,22 @@
     <p>Tabuu’yu oynamak için hesap açılmaz. Uygulama ad, e-posta, rehber veya mikrofon istemez; GPS/konum izni açmaz. Reklam yoktur; veriler reklam veya reklam ölçümü için üçüncü taraf verisiyle eşleştirilmez. Desteleri indirmek için sunucuya bağlanıldığında barındırma erişim kayıtları oluşabilir.</p>
 
     <h2>Cihazda kalan veriler</h2>
-    <p>Takım adları, oyun ayarları, seçili desteler, ses/titreşim tercihleri, yarım kalan maç, indirilen desteler ve kapak önbelleği yalnızca cihazda durur; uygulama veritabanına oyuncu kaydı olarak gönderilmez. Uygulama silinince cihazdaki bu veriler silinir.</p>
+    <p>Takım adları, yaş onayı, oyun ayarları, seçili desteler, ses/titreşim tercihleri, yarım kalan maç, indirilen desteler ve kapak önbelleği yalnızca cihazda durur; uygulama veritabanına oyuncu kaydı olarak gönderilmez. Uygulama silinince cihazdaki bu veriler silinir.</p>
 
-    <h2>Toplanan teknik veriler (ağ)</h2>
-    <p>Uygulama yayındaki deste listesini, ücretsiz deste dosyalarını ve kapak görsellerini indirmek için Supabase barındırmasına bağlanır. Ücretli bir deste için satın alma doğrulama sunucusuna istek atılabilir.</p>
-    <p>Bu isteklerde oluşan ve barındırma erişim loglarında görülebilen veriler: IP adresi; yaklaşık konum (ülke, şehir, bölge); User-Agent gibi istemci başlıkları; istek yolu ve zamanı; yanıt durumu ve süresi. Uygulama bunları kendi veritabanına oyuncu satırı olarak yazmaz.</p>
-    <p><strong>Amaç:</strong> desteleri sunmak ve hizmeti teknik olarak işletmek / teşhis etmek (uygulama işlevi). Reklam, profilleme veya üçüncü taraf reklam ölçümü için kullanılmaz.</p>
-    <p><strong>Alıcı:</strong> barındırma sağlayıcısı Supabase (erişim logları). Satın alma ödemesi Apple tarafından işlenir; uygulama kart bilgisi görmez. Ücretli indirmede Apple’ın imzaladığı işlem kaydı doğrulama için sunucuya gönderilebilir; uygulama veritabanına yazılmaz.</p>
-    <p><strong>Yurt dışı:</strong> Supabase altyapısı Türkiye dışında veri işleyebilir. Bu bildirimde aktarım için ayrı bir hukuki dayanak metni uydurulmamıştır.</p>
-    <p><strong>Saklama:</strong> Supabase Free planında belgelenen API ve veritabanı log saklama süresi 1 gündür. Bu süre yalnızca bu log kategorisi içindir; tüm altyapı kayıtlarının 24 saatte silindiği anlamına gelmez. Cihazdaki veriler uygulama silinene kadar cihazda kalır.</p>
+    <h2>İçerik nereden indirilir?</h2>
+    <p><strong>1.2.1 ve önceki sürümler</strong> deste listesini, ücretsiz kartları ve kapakları Supabase üzerinden indirir. Ücretli destelerde satın alma doğrulama sunucusuna da istek gönderilebilir.</p>
+    <p><strong>1.2.2</strong> kategorileri, deste listesini, kapakları ve ücretsiz kartları HTTPS üzerinden kendi sunucumuzdan (muratkardesler.com) ister. Bu sürümde içerik istekleri için Supabase kullanılmaz.</p>
+
+    <h2>Bağlantı sırasında işlenen bilgiler</h2>
+    <p>İstek, indirmek istediğin içeriğin yolunu veya kimliğini içerir. İçeriği ulaştırmak, hizmeti korumak ve hataları incelemek için sunucu ve ağ hizmetleri IP adresini, IP’den çıkarılabilen yaklaşık konumu, istemci bilgilerini, istek zamanını, yanıt durumunu ve süresini işleyebilir. Bu bilgiler oyuncu profili oluşturmak veya reklam göstermek için kullanılmaz.</p>
+    <p>Eski sürümlerde Supabase, 1.2.2’de sunucumuz ve bağlantıyı ileten ağ hizmetleri bu istekleri işler. Hizmet sağlayıcılar verileri Türkiye dışında işleyebilir. Erişim kayıtlarının saklama süresi sağlayıcıya ve kayıt türüne göre değişir. Eski sürümlerdeki Supabase kayıt süreleri 1.2.2 sunucusu için geçerli değildir.</p>
+
+    <h2>Apple ve satın almalar</h2>
+    <p>Ödemeleri Apple işler. Tabuu ödeme kartı bilgilerini almaz. Eski sürümlerde ücretli bir indirme için Apple’ın imzaladığı işlem kaydı doğrulama sunucusuna gönderilebilir.</p>
+    <p>1.2.2’de doğrulama hizmeti açıkken, bir deste satın aldığında veya satın alımlarını geri yüklediğinde Tabuu sunucumuza ürün kodunu ve Apple’ın imzaladığı işlem kaydını gönderir. Paketlerde istenen destenin kodu da iletilir. Sunucumuz işlemin geçerliliğini ve ödemenin iade edilip edilmediğini Apple ile kontrol eder. Ücretli deste yalnızca erişim hakkın doğrulanırsa indirilir.</p>
 
     <h2>Haklar ve başvuru</h2>
-    <p>Cihazındaki oyun verisini uygulamayı silerek kaldırabilirsin. Gizlilik talepleri için: <a href="mailto:murat.kardesler3019@gmail.com">murat.kardesler3019@gmail.com</a>. Destek: <a href="./support.html">destek sayfası</a>.</p>
+    <p>Cihazındaki oyun verisini uygulamayı silerek kaldırabilirsin. Destek için yazarsan e-posta adresini ve mesajını yanıt vermek için kullanırız. Verilerin hakkında bilgi almak, düzeltme veya silme talebinde bulunmak için bize yazabilirsin. <a href="mailto:murat.kardesler3019@gmail.com">murat.kardesler3019@gmail.com</a>. Destek: <a href="./support.html">destek sayfası</a>.</p>
 
     <h2>Değişiklikler</h2>
     <p>Bu metin değişirse yeni tarihiyle burada yayınlanır.</p>
@@ -57,7 +61,7 @@
 
   <section id="en" lang="en">
     <h1>Tabuu Privacy Notice</h1>
-    <p class="meta">Last updated: 21 November 2026 · App: Tabuu (App Store name: Tabuu: Laflio)</p>
+    <p class="meta">Tabuu · 26 December 2026</p>
 
     <h2>Who</h2>
     <p>This notice is provided by Murat Kardeşler (individual developer).</p>
@@ -67,18 +71,22 @@
     <p>You do not create an account to play Tabuu. The app does not ask for your name, email, contacts or microphone, and does not request GPS location permission. There are no ads, and data is not linked with third-party data for advertising or ad measurement. When decks are downloaded, hosting access logs may be created.</p>
 
     <h2>Data that stays on the device</h2>
-    <p>Team names, game settings, selected decks, sound/haptics preferences, an unfinished match, downloaded decks and cover caches stay on the device only; they are not written as a player record in the app database. Deleting the app removes this on-device data.</p>
+    <p>Team names, age confirmation, game settings, selected decks, sound/haptics preferences, an unfinished match, downloaded decks and cover caches stay on the device only; they are not written as a player record in the app database. Deleting the app removes this on-device data.</p>
 
-    <h2>Technical data collected (network)</h2>
-    <p>The app connects to Supabase hosting to download the published deck catalog, free deck files and cover images. A purchase-verification server may be called for a paid deck.</p>
-    <p>Data that appears in hosting access logs for these requests: IP address; approximate location (country, city, region); client headers such as User-Agent; request path and time; response status and duration. The app does not write these as a player row in its own database.</p>
-    <p><strong>Purpose:</strong> deliver decks and operate / diagnose the service (app functionality). Not used for advertising, profiling or third-party ad measurement.</p>
-    <p><strong>Recipients:</strong> hosting provider Supabase (access logs). Apple processes payment for purchases; the app never sees card details. For paid downloads, Apple’s signed transaction may be sent to a verification server and is not stored in the app database.</p>
-    <p><strong>International:</strong> Supabase infrastructure may process data outside Türkiye. This notice does not invent a separate legal basis for transfers.</p>
-    <p><strong>Retention:</strong> On Supabase Free, the documented retention for API and database logs is 1 day. That covers only that log category; it does not mean every infrastructure record is deleted after 24 hours. On-device data remains until the app is deleted.</p>
+    <h2>Where does content come from?</h2>
+    <p><strong>1.2.1 and earlier</strong> download the deck catalog, free cards and covers from Supabase. Paid decks may also require a request to a purchase verification server.</p>
+    <p><strong>1.2.2</strong> requests categories, the deck catalog, covers and free cards from our own server (muratkardesler.com) over HTTPS. This version does not use Supabase for content requests.</p>
+
+    <h2>Information processed during a connection</h2>
+    <p>Requests include the path or ID of the content you want to download. To deliver content, protect the service and diagnose errors, servers and network services may process your IP address, approximate location inferred from it, client information, request time, response status and duration. This information is not used to build player profiles or show ads.</p>
+    <p>Supabase processes these requests in older versions. In 1.2.2, our server and the network services that route the connection process them. Providers may process data outside Türkiye. Access log retention varies by provider and type of record. Supabase retention periods for earlier versions do not apply to the 1.2.2 server.</p>
+
+    <h2>Apple and purchases</h2>
+    <p>Apple handles payments. Tabuu does not receive payment card details. In earlier versions, a paid download may send an Apple-signed transaction to a verification server.</p>
+    <p>In 1.2.2, when the verification service is available, buying a deck or restoring purchases sends the product ID and an Apple-signed transaction to our server. For bundles, Tabuu also sends the requested deck ID. Our server checks with Apple that the transaction is valid and has not been refunded. The paid deck is available to download only after your access is verified.</p>
 
     <h2>Rights and contact</h2>
-    <p>You can remove on-device game data by deleting the app. For privacy requests: <a href="mailto:murat.kardesler3019@gmail.com">murat.kardesler3019@gmail.com</a>. Support: <a href="./support.html">support page</a>.</p>
+    <p>You can remove on-device game data by deleting the app. If you contact support, we use your email address and message to respond. You can ask about your data or request correction or deletion by email at <a href="mailto:murat.kardesler3019@gmail.com">murat.kardesler3019@gmail.com</a>. Support: <a href="./support.html#en">support page</a>.</p>
 
     <h2>Changes</h2>
     <p>If this notice changes, the new version is published here with its date.</p>
